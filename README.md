@@ -1,29 +1,29 @@
 # Translate4you Mobile
 
-Plugin de [Aliucord](https://github.com/Aliucord/Aliucord) (Discord para Android 126.21) que traduce conversaciones enteras. Detecta el idioma de cada chat: si es el tuyo no toca nada; si es otro, ves los mensajes traducidos dentro del propio chat y lo que envías o editas sale en el idioma del chat.
+An [Aliucord](https://github.com/Aliucord/Aliucord) plugin (Discord for Android 126.21) that translates whole conversations. It detects the language of each chat: if it's yours, nothing changes; if it's another one, messages are shown translated right in the chat, and what you send or edit goes out in the chat's language.
 
-Versión para PC (Vencord): [Translate4you](https://github.com/sneal4you/Translate4you).
+Desktop version (Vencord): [Translate4you](https://github.com/sneal4you/Translate4you).
 
-## Qué hace
+## Features
 
-- **Detecta el idioma de cada chat** por la mayoría de sus mensajes, sin dejarse engañar por risas, abreviaturas o un texto pegado.
-- **Botón en la barra superior del chat** con su idioma (`EN`, `OFF`, `?`): tócalo para activar o desactivar la traducción en ese chat y mantenlo pulsado para ver su estado.
-- **Etiqueta gris en cada mensaje traducido**, como `(en → es)`: tócala, o elige *Traducir* en el menú del mensaje, para cambiar entre el original y la traducción. Tus mensajes enviados se ven con lo que escribiste.
-- **Lo que envías o editas sale traducido** al idioma del chat. Si la traducción falla, no se envía y el texto se queda en el cuadro.
-- **Se respetan el formato, las menciones, los emojis, los enlaces, las marcas de tiempo y el código.**
-- Funciona con Google Translate (gratis, sin clave), DeepL y LibreTranslate. `/translate` traduce y envía un mensaje suelto.
+- **Detects each chat's language** from most of its messages, without being fooled by laughter, abbreviations or a pasted text.
+- **A button in the chat's top bar** shows its language (`EN`, `OFF`, `?`): tap it to turn translation on or off for that chat, and long-press it to see its state.
+- **A grey tag on each translated message**, like `(en → es)`: tap it, or choose *Traducir* in the message menu, to switch between the original and the translation. Your own sent messages show exactly what you typed.
+- **What you send or edit goes out translated** into the chat's language. If the translation fails, nothing is sent and your text stays in the chat box.
+- **Formatting, mentions, emojis, links, timestamps and code are kept.**
+- Works with Google Translate (free, no key), DeepL and LibreTranslate. `/translate` translates and sends a single message.
 
-En los ajustes del plugin eliges *Mi idioma* (español por defecto) y el *Idioma por defecto* al que enviar en un chat cuyo idioma aún no se conoce.
+In the plugin settings you choose *Mi idioma* (your language, Spanish by default) and *Idioma por defecto*, the language to send in when a chat's language isn't known yet. The plugin's interface is in Spanish.
 
-## Instalar
+## Install
 
-1. Si tienes TranslateMessages, borra `Aliucord/plugins/TranslateMessages.zip`: si no, se traduciría todo dos veces. Tus ajustes se copian solos.
-2. Descarga [Translate4youMobile.zip](https://raw.githubusercontent.com/sneal4you/Translate4you-Mobile/builds/Translate4youMobile.zip) y muévelo a `Almacenamiento interno/Aliucord/plugins/`.
-3. Cierra Discord del todo y vuelve a abrirlo.
+1. If you have TranslateMessages, delete `Aliucord/plugins/TranslateMessages.zip`, or everything would be translated twice. Your settings are copied over automatically.
+2. Download [Translate4youMobile.zip](https://raw.githubusercontent.com/sneal4you/Translate4you-Mobile/builds/Translate4youMobile.zip) and move it to `Internal storage/Aliucord/plugins/`.
+3. Fully close Discord and open it again.
 
-Las actualizaciones llegan por el Updater de Aliucord.
+Updates arrive through Aliucord's updater.
 
-## Créditos
+## Credits
 
-- Autor: Sneal4you.
-- Basado en [TranslateMessages](https://github.com/yutaplug/yutaplugins) de **yutaplug**: los servicios de traducción (Google, DeepL y LibreTranslate), la página de ajustes, el menú del mensaje, el comando `/translate` y la forma de mostrar el texto traducido vienen de su plugin.
+- Author: Sneal4you.
+- Based on [TranslateMessages](https://github.com/yutaplug/yutaplugins) by **yutaplug**: the translation services (Google, DeepL and LibreTranslate), the settings page, the message menu, the `/translate` command and the way translated text is shown come from that plugin.
