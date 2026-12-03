@@ -1,0 +1,21 @@
+# Build
+/local.properties
+/setup.ps1
+/.kotlin/
+/.gradle/
+/.javatmp/
+**/build/
+**/.cxx/
+**/.externalNativeBuild/
+
+# Editor
+/.vscode/
+/.idea/
+/*.iml
+
+# System
+.DS_Store
+Thumbs.db
+AGENTS.md
+CLAUDE.md
+/discord-jadx
